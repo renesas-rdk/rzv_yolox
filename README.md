@@ -17,7 +17,7 @@ The classes are designed to be used via the ``rzv_model::BaseModel`` interface (
 
 For preparing the AI model files and converting to the DRP-AI compatible format, please refer to the:
 - [YOLOX documentation](https://github.com/Megvii-BaseDetection/YOLOX)
-- [How to convert yolox_onnx models for V2H](https://github.com/renesas-rz/rzv_drp-ai_tvm/blob/main/docs/model_list/how_to_convert/How_to_convert_yolox_onnx_models_V2H.md)
+- [RUHMI MPU DRP-AI3](https://github.com/renesas/ruhmi-mpu-drp-ai3): the models must be compiled with RUHMI MPU DRP-AI3 (see `rzv_model`). The `hand_models` repository has YOLOX compile scripts and a tutorial in `compilation/tutorial_model_compilation.md`.
 
 ### Basic YOLOX Detection
 
